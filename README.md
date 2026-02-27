@@ -17,9 +17,11 @@ const WISH = new Developer(
   /** skill 🎒 */
   ['React', 'Next.js', 'Vite', 'Turbo Monorepo', 'NestJS'],
   /** interest 🧚🏻‍♀️ */
-  ['Web', 'Translate', 'Make a Module in Rollup or Vite', 'Microfrontend', 'BFF(Backend for Frontend)'],
+  ['Web', 'BFF(Backend for Frontend)', 'Data Visualizing', 'Context Engineering'],
+  /** domain interest **/
+  ['Fin-tech', 'E-commerce', 'Web3', 'Payments']
   /** experience 🏃🏻‍♀️ */
-  ['SmartMind full stack developer (since 2021.07~)'] 
+  ['SmartMind Frontend Developer (since 2021.07~2024.08)', 'PILab Technology Frontend Developer (since 2024.09~'] 
   );
 ```
 <div align="center">
